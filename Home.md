@@ -1,6 +1,17 @@
 Welcome to the opentaal-wordlist wiki!
 
 
+# dutch
+
+Dutch word lists and dictionaries for Spell, Ispell, Aspell, Myspell and Hunspell
+
+This repository is aimed at collecting all information and files involved in the source package dutch and resulting architecture-independent packages in order to improve these in the near future. The resulting packages are:
+* wdutch for Spell
+* idutch for Ispell
+* aspell-nl for Aspell
+* myspell-nl for Myspell
+* hunspell-nl for Hunspell
+
 ## Sources
 
 
